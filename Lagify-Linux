@@ -5,7 +5,7 @@ import zipfile
 import subprocess
 import shutil
 
-URL = "https://github.com/DevSugv/Lagify-Linux/releases/download/main1/Release.zip"
+URL = "https://github.com/CodingSugv/Lagify-Linux/releases/download/forinstaller/Release.zip"
 ZIP_PATH = "Release.zip"
 EXTRACT_DIR = "Release"
 RUN_SCRIPT = os.path.join(EXTRACT_DIR, "release", "Lagify.py")
