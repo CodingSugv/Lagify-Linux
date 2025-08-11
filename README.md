@@ -38,7 +38,7 @@ pip install requests
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/DevSugv/Lagify-Linux.git
+   git clone https://github.com/CodingSugv/Lagify-Linux.git
    cd Lagify-Linux
 
 2. Give rights and Run the install script:
